@@ -19,7 +19,7 @@
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
     "@playwright/test": "^1.63.0",
-    "@types/bun": "^1.4.4",
+    "@types/bun": "^1.4.5",
     "husky": "^9.0.0",
     "playwright": "^1.63.0"
   }
